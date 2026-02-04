@@ -1,0 +1,12 @@
+[project]
+name = "adk-tw-departure-advisor"
+version = "0.1.0"
+description = "A Taiwan-specific departure advisor agent built with Google ADK."
+dependencies = [
+    "google-adk",
+    "requests",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
